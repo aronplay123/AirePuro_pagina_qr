@@ -1,0 +1,5 @@
+{
+  "name": "Aire Puro - Pausa Obligatoria",
+  "description": "Una aplicación minimalista diseñada para forzar una pausa de 5 minutos y motivar al usuario a salir a respirar aire puro mediante un cronómetro regresivo y una interfaz inmersiva.",
+  "requestFramePermissions": []
+}
